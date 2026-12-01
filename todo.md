@@ -15,7 +15,7 @@
 - [x] `index.html` (landing page)
 - [x] `README.md`
 - [x] Inicializar git e publicar em `linnoff88-dev/mastercodex`
-- [x] Ativar GitHub Pages → https://linnoff88-dev.github.io/arckhe-/
+- [x] Ativar GitHub Pages → https://linnoff88-dev.github.io/arckhe-mastercodex/arckhe-/
 
 ---
 
@@ -110,7 +110,7 @@
 | Trilha 6 (Escala) | Rose | 5 | 2.223 |
 | **TOTAL** | | **34** | **15.606** |
 
-**Curso publicado:** https://linnoff88-dev.github.io/arckhe-/
+**Curso publicado:** https://linnoff88-dev.github.io/arckhe-mastercodex/arckhe-/
 
 ---
 
