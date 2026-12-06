@@ -10,7 +10,7 @@
 
 ## Sobre
 
-Master Codex é um curso premium em formato HTML (texto + imagens), seguindo o padrão visual [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mastercodex).
+Master Codex é um curso premium em formato HTML (texto + imagens), seguindo o padrão visual [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mastercodex/).
 
 **Promessa:** transformar você de "vibe coder" curioso em operador de uma fábrica de SaaS com agentes de IA — com seu primeiro cliente pagante ainda durante o curso.
 
